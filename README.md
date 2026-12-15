@@ -43,7 +43,6 @@ Extended guides live under [`docs/`](docs/README.md):
 ├── .github/
 │   ├── dependabot.yml
 │   └── workflows/
-│       ├── dependabot-auto-merge.yml
 │       ├── lint.yml                 # Lints workflows, commits, and shell scripts
 │       ├── security.yml             # Secret scanning, Trivy config scan, and workflow audits
 │       ├── release.yml              # Semantic release and Helm chart publishing to GHCR
