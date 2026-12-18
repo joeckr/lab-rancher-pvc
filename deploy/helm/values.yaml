@@ -27,6 +27,8 @@ nameOverride: ""
 local-path-provisioner:
   replicaCount: 1
   namespaceOverride: local-path-storage
+  # Required when pulling from dhi.io or a private registry
+  imagePullSecrets: []
 
   image:
     repository: dhi.io/local-path-provisioner
