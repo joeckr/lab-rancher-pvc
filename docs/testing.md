@@ -73,7 +73,7 @@ spec:
       type: RuntimeDefault
   containers:
     - name: writer
-      image: docker.io/library/busybox:latest
+      image: dhi.io/busybox:1.37.0-debian13
       command: ["/bin/sh", "-c", "echo 'Hello from Talos!' > /data/message.txt && cat /data/message.txt && sleep 3600"]
       securityContext:
         allowPrivilegeEscalation: false
