@@ -1,5 +1,5 @@
 apiVersion: v2
-name: pvc-rancher
+name: rancher-pvc
 description: Helm chart wrapping Rancher Local Path Provisioner hardened for Talos Linux and restricted Pod Security Standards
 type: application
 version: 0.1.1

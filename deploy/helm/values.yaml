@@ -27,15 +27,17 @@ nameOverride: ""
 local-path-provisioner:
   replicaCount: 1
   namespaceOverride: local-path-storage
+  # Required when pulling from dhi.io or a private registry
+  imagePullSecrets: []
 
   image:
-    repository: docker.io/rancher/local-path-provisioner
-    tag: v0.0.37
+    repository: dhi.io/local-path-provisioner
+    tag: "0.0.39-debian13"
     pullPolicy: IfNotPresent
 
   helperImage:
-    repository: docker.io/library/busybox
-    tag: latest
+    repository: dhi.io/busybox
+    tag: "1.37.0-debian13"
 
   # Talos Linux has an immutable root filesystem (/) and ephemeral /opt.
   # Persistent local storage on Talos resides under /var (/var/local/local-path-provisioner by default).
@@ -58,9 +60,9 @@ local-path-provisioner:
   hostUsers: true
   podSecurityContext:
     runAsNonRoot: true
-    runAsUser: 65534
-    runAsGroup: 65534
-    fsGroup: 65534
+    runAsUser: 65532
+    runAsGroup: 65532
+    fsGroup: 65532
     seccompProfile:
       type: RuntimeDefault
 
@@ -68,8 +70,8 @@ local-path-provisioner:
     allowPrivilegeEscalation: false
     readOnlyRootFilesystem: true
     runAsNonRoot: true
-    runAsUser: 65534
-    runAsGroup: 65534
+    runAsUser: 65532
+    runAsGroup: 65532
     capabilities:
       drop:
         - ALL

@@ -26,5 +26,5 @@ Thumbs.db
 .discovered_charts.txt
 
 # Helm charts
-chart/charts/
+deploy/helm/charts/
 rendered.yaml
