@@ -1,6 +1,6 @@
 dependencies:
 - name: local-path-provisioner
   repository: oci://ghcr.io/rancher/local-path-provisioner/charts
-  version: 0.0.38
-digest: sha256:2d62521c65c8bd311ef85171e0771aae6f80931f4f219259e63ef1590fdd8606
-generated: "2026-12-10T04:08:06.046739868Z"
+  version: 0.0.39
+digest: sha256:7cc824d5d8c618d1f927c287bedd9336bcf9f31917c0cbe25221bf411fc9ed60
+generated: "2026-12-24T04:08:34.081369362Z"
